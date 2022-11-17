@@ -17,7 +17,7 @@ _* {_ \
 _}_
 
 <br />
-<br />
+
 ## Jackie:
 * write image gallery CSS
 * write showcase CSS
