@@ -7,13 +7,11 @@
 <br />
 
 _**Starting color palette:**_ \
-_* {_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _font-family: 'Poiret One', sans-serif;_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _--dark: rgba(42,1,71,1.0);_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _--transdark: rbga(42,1,71,0.2);_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _--bgcolor: rgba(210,180,140,1.0);_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _--bright: rgba(220,0,150,1.0);_ \
-&nbsp;&nbsp;&nbsp;&nbsp;    _--light: rgba(255,255,255,1.0);_ \
+_--dark: #2a0147_ \
+_--transdark: #2a0147 but 20% opacity_ \
+_--bgcolor: #d2b48c_ \
+_--bright: #dc0096_ \
+_--light: #ffffff_ \
 _}_
 
 <br />
