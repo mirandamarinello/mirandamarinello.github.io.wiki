@@ -1,4 +1,4 @@
-## Miranda:
+## Miranda
 * crop and update image on jewelry page
 * create color palette
 * verify color palette is web safe
@@ -15,7 +15,7 @@ _--light: #ffffff_
 
 <br />
 
-## Jackie:
+## Jackie
 * write image gallery CSS
 * write showcase CSS
 * determine best approach for mobile first responsive layout
